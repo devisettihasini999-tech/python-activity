@@ -14,4 +14,4 @@ THE 10 QUESTIONS
 7. String-Based Examination Answer Evaluation (Case Study #31)
 8. Student Marks Matrix Analysis (Case Study #42)
 9. Tuple-Based Product Catalogue Audit (Case Study #49)
-10. Food Waste Monitoring System (Case Study #53)
+10. Food Waste Monitoring System (Case Study #53) 
